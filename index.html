@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sideBar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/favicon.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="main_container">
+        <div class="right_container" id="side_bar">
+            <h3>South Indian Explorer</h3>
+           <button class="sidebar_button" id="gods_viewer" onclick="showImages('gods')">DEITIES</button>
+           <button class="sidebar_button" id="places_viewer"  onclick="showImages('places')">PLACES</button>
+           <button class="sidebar_button" id="food_viewer"  onclick="showImages('foods')">FOODS</button>
+           <button class="sidebar_button" id="actor_viewer"  onclick="showImages('actors')">ACTORS</button>
+           <button class="sidebar_button" id="cultures_viewer"  onclick="showImages('cultures')">CLUTURES</button>
+           <button class="sidebar_button" id="nature_viewer"  onclick="showImages('natures')">NATURE</button>
+        </div>
+        <div class="left_container" id="image_viewer">
+            <p>Discover South India through curated visuals of culture, cuisine, nature, and heritage.</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

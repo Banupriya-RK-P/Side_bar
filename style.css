@@ -1,0 +1,153 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== BODY ===== */
+body {
+  height: 100vh;
+  overflow: hidden;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* ===== MAIN ===== */
+.main_container {
+  display: flex;
+  height: 100vh;
+}
+
+/* ===== SIDEBAR ===== */
+.right_container {
+  width: 220px;
+  background: #1f1f2e;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* TITLE */
+.right_container h3 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+  color: #ffcc00;
+}
+
+/* BUTTON */
+.sidebar_button {
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #3a3a4f;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sidebar_button:hover {
+  background: #ffcc00;
+  color: black;
+  transform: translateX(5px);
+}
+
+/* ===== IMAGE AREA ===== */
+.left_container {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Empty State Text (Initial View) */
+.left_container p {
+  font-size: 1.3rem;
+  max-width: 500px;
+  text-align: center;
+  line-height: 1.6;
+  color: #ffcc00;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 25px 30px;
+  border-radius: 15px;
+ font-weight: bolder;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+/* ===== GRID ===== */
+.image_gallery {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+/* ===== CARD ===== */
+.image_card {
+  position: relative;
+  border-radius: 15px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* IMAGE */
+.image_card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+/* HOVER ZOOM */
+.image_card:hover img {
+  transform: scale(1.1);
+}
+
+/* DOWNLOAD BUTTON */
+.download_btn {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: #ffcc00;
+  color: black;
+  padding: 6px 10px;
+  border-radius: 50%;
+  font-size: 14px;
+  text-decoration: none;
+  display: none;
+}
+
+/* SHOW BUTTON ON HOVER */
+.image_card:hover .download_btn {
+  display: block;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .image_gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .main_container {
+    flex-direction: column;
+  }
+
+  .right_container {
+    flex-direction: row;
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .image_gallery {
+    grid-template-columns: 1fr;
+  }
+}
